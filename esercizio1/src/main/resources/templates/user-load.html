@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>User Load</title>
+</head>
+<body>
+
+<div th:if="${error}">
+    <h2 th:text="${error}"></h2>
+</div>
+
+<div th:if="${user}">
+    <h2>User Found</h2>
+    <p>ID: <span th:text="${user.id}"></span></p>
+    <p>Name: <span th:text="${user.name}"></span></p>
+    <p>Surname: <span th:text="${user.surname}"></span></p>
+</div>
+
+</body>
+</html>
